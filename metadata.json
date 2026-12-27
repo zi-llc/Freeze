@@ -1,0 +1,6 @@
+{
+  "name": "Zified",
+  "description": "Zified by Zi LLC (www.zi.gr) — strict app containment utility for isolating user and system apps from background processing and background data unless actively in view.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

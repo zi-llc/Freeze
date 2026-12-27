@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Zified</string>
+    <string name="brand_byline">by Zi LLC • www.zi.gr</string>
+    <string name="accessibility_service_label">Zified Auto Force-Stop</string>
+    <string name="accessibility_service_desc">Detects the active app in real time and automatically clicks Android\'s Force Stop button on chambered or non-whitelisted apps when freezing them.</string>
+    <string name="channel_monitor_name">Containment Monitor</string>
+    <string name="channel_monitor_desc">Shows live status of background containment, self-restart suppression, and firewall enforcement.</string>
+    <string name="channel_vpn_name">Data Firewall</string>
+    <string name="channel_vpn_desc">Local loopback VPN isolating background network access for chambered apps.</string>
+    <string name="notif_monitor_title">Zified Active</string>
+    <string name="notif_monitor_idle">Monitoring %1$d chambered app(s)</string>
+    <string name="notif_action_sweep">Freeze All</string>
+    <string name="notif_action_stop">Pause</string>
+    <string name="notif_vpn_title">Zified Data Firewall</string>
+    <string name="notif_vpn_body">Blocking background traffic for %1$d app(s) not in view</string>
+
+    <!-- Navigation -->
+    <string name="nav_chamber">Chamber</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_purge">Purge</string>
+    <string name="nav_logs">Logs</string>
+
+    <!-- Actions & Labels -->
+    <string name="btn_grant_usage">Usage Access</string>
+    <string name="btn_grant_notif">Allow Alerts</string>
+    <string name="btn_enable_accessibility">Enable Auto Force-Stop</string>
+    <string name="btn_enable_vpn">Enable Firewall</string>
+    <string name="btn_disable_vpn">Stop Firewall</string>
+    <string name="btn_start_monitor">Arm Monitor</string>
+    <string name="btn_stop_monitor">Disarm Monitor</string>
+    <string name="btn_sweep_chamber">Freeze Chamber</string>
+    <string name="btn_purge_all">Force-Close All</string>
+    <string name="btn_open_settings">App Info</string>
+    <string name="btn_clear_logs">Clear Logs</string>
+    <string name="search_apps_hint">Search apps or package name…</string>
+    <string name="empty_chamber_title">Chamber is Empty</string>
+    <string name="empty_chamber_subtitle">Add user-installed or system apps from the Apps tab to isolate them from background runs and data.</string>
+    <string name="empty_logs_title">No Containment Events</string>
+    <string name="empty_logs_subtitle">Arm the monitor or run a freeze sweep to record live force-stop and firewall events.</string>
+    <string name="empty_whitelist_hint">No whitelisted apps yet. Mark critical apps like Phone, Clock, or Messaging as Safe to protect them from sweeps.</string>
+    <string name="mode_chamber">Chamber</string>
+    <string name="mode_whitelist">Safe</string>
+    <string name="mode_unmanaged">Default</string>
+</resources>
